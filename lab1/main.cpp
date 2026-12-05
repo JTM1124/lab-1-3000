@@ -1,4 +1,5 @@
-//
+//  Here is a comment to commit to XCODE
+// sending a comment back to GITHUB
 //  main.cpp
 //  lab1
 //
